@@ -37,8 +37,8 @@ APP_NAME = 'Taller de Fuentes'
 APP_ID = 'font_family'
 GITHUB_REPO = 'UnifySuite/FontFamily'
 DEFAULT_VERSION = '1.0.2'
-FALLBACK_SETUP_ASSET = 'UnifySuite-FontFamily-Setup.exe'
-FALLBACK_ZIP_ASSET = 'UnifySuite-FontFamily.zip'
+FALLBACK_SETUP_ASSET = 'FontFamily-Setup.exe'
+FALLBACK_ZIP_ASSET = 'FontFamily.zip'
 EXCLUDED_ASSETS = ()
 
 API_URL = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
