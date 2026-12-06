@@ -1,7 +1,7 @@
 """
 ui/main_window.py
 ─────────────────
-Ventana principal de MediaHub-FontFamily — "Atelier Tipográfico & Glifos".
+Ventana principal de UnifySuite-FontFamily — "Atelier Tipográfico & Glifos".
 Diseño editorial de doble lienzo ("El Telar Tipográfico") que permite combinar
 múltiples fuentes Unicode, símbolos raros, caracteres invisibles, marcos y emojis
 dentro de una misma caja de composición antes de copiar el resultado final.
@@ -242,7 +242,7 @@ class FontFamilyWindow(QMainWindow):
 
     def _get_favs_file(self) -> str:
         home = os.environ.get("USERPROFILE") or os.path.expanduser("~")
-        folder = os.path.join(home, ".mediahub")
+        folder = os.path.join(home, ".unifysuite")
         os.makedirs(folder, exist_ok=True)
         return os.path.join(folder, "fontfamily_favorites.json")
 
@@ -274,7 +274,7 @@ class FontFamilyWindow(QMainWindow):
         self.resize(1380, 840)
         self.setMinimumSize(1180, 700)
         base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        icon_path = os.path.join(base_dir, "assets", "hub", "Media-Hub.ico")
+        icon_path = os.path.join(base_dir, "assets", "hub", "UnifySuite.ico")
         if os.path.isfile(icon_path):
             self.setWindowIcon(QIcon(icon_path))
 
@@ -531,7 +531,7 @@ class FontFamilyWindow(QMainWindow):
         # Barra de muestra de texto + sincronización
         top_row = QHBoxLayout()
         top_row.setSpacing(8)
-        self.input_font_sample = QLineEdit("Hola MediaHub 2026")
+        self.input_font_sample = QLineEdit("Hola UnifySuite 2026")
         self.input_font_sample.textChanged.connect(self._refresh_font_cards_preview)
         top_row.addWidget(self.input_font_sample, 1)
 
@@ -989,7 +989,7 @@ class FontFamilyWindow(QMainWindow):
 
         sample_txt = self.input_font_sample.text().strip()
         canvas_txt = self.editor.toPlainText()
-        if sample_txt and sample_txt != "Hola MediaHub 2026":
+        if sample_txt and sample_txt != "Hola UnifySuite 2026":
             styled = TypographyEngine.transform_text(sample_txt, style_id)
             if not canvas_txt.strip():
                 self.editor.setPlainText(styled)
@@ -1005,11 +1005,11 @@ class FontFamilyWindow(QMainWindow):
                 self.editor.setPlainText(styled)
                 self.show_toast(self.tr_str("toast_inserted", item=styled[:22]))
             else:
-                styled = TypographyEngine.transform_text("Hola MediaHub", style_id)
+                styled = TypographyEngine.transform_text("Hola UnifySuite", style_id)
                 self.editor.setPlainText(styled)
 
     def copy_single_font_preview(self, style_id: str):
-        sample_txt = self.input_font_sample.text().strip() or self.editor.toPlainText().strip() or "Hola MediaHub"
+        sample_txt = self.input_font_sample.text().strip() or self.editor.toPlainText().strip() or "Hola UnifySuite"
         styled = TypographyEngine.transform_text(sample_txt, style_id)
         QApplication.clipboard().setText(styled)
         self.show_toast(self.tr_str("toast_copied", item=styled[:24]))
@@ -1158,7 +1158,7 @@ class FontFamilyWindow(QMainWindow):
     # ─────────────────────────────────────────────────────────────────────────
 
     def _refresh_font_cards_preview(self):
-        sample = self.input_font_sample.text().strip() or "Hola MediaHub 2026"
+        sample = self.input_font_sample.text().strip() or "Hola UnifySuite 2026"
         for sid, refs in self.font_cards_widgets.items():
             styled = TypographyEngine.transform_text(sample, sid)
             refs["lbl_preview"].setText(styled)

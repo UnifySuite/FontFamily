@@ -1,1 +1,1 @@
-"""Core engine for MediaHub-FontFamily (Atelier Tipográfico & Glifos)."""
+"""Core engine for UnifySuite-FontFamily (Atelier Tipográfico & Glifos)."""

@@ -1,7 +1,7 @@
 """
 core/typography_engine.py
 ─────────────────────────
-Motor de transformación tipográfica Unicode para MediaHub-FontFamily.
+Motor de transformación tipográfica Unicode para UnifySuite-FontFamily.
 Soporta:
 - Más de 30 familias tipográficas Unicode (Góticas, Caligráficas, Serif, Sans,
   Burbujas, Bloques, Versalitas, Vaporwave, Invertido, Glitch, Decoradas).

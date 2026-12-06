@@ -1,8 +1,8 @@
 """
 ui/studio_theme.py
 ──────────────────
-Sistema de temas estéticos tipo "Atelier Tipográfico / Editorial" para MediaHub-FontFamily.
-Diseñado específicamente para diferenciarse del resto del ecosistema MediaHub:
+Sistema de temas estéticos tipo "Atelier Tipográfico / Editorial" para UnifySuite-FontFamily.
+Diseñado específicamente para diferenciarse del resto del ecosistema UnifySuite:
 1. 'paper'  — Papel Editorial (Cálido, crema pergamino, tinta espresso y terracota).
 2. 'velvet' — Atelier Nocturno (Obsidiana ciruela, crema champán, oro rosa y ámbar).
 3. 'matcha' — Cyber Matcha (Tinta botánica profunda, menta neón y verde salvia).

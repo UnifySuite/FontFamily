@@ -1,1 +1,1 @@
-"""UI package for MediaHub-FontFamily."""
+"""UI package for UnifySuite-FontFamily."""

@@ -2,7 +2,7 @@
 core/glyph_catalog.py
 ─────────────────────
 Bóveda de Caracteres Invisibles, Símbolos Especiales, Marcos Decorativos,
-Kaomojis, Divisores Estéticos y Emojis para MediaHub-FontFamily.
+Kaomojis, Divisores Estéticos y Emojis para UnifySuite-FontFamily.
 """
 
 from __future__ import annotations

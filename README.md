@@ -1,6 +1,6 @@
-# ✒️ MediaHub — FontFamily Atelier v1.0.0
+# ✒️ UnifySuite — FontFamily Atelier v1.0.0
 
-Estudio editorial de composición tipográfica Unicode, caracteres invisibles, símbolos especiales, marcos estéticos y emojis para el ecosistema **MediaHub**.
+Estudio editorial de composición tipográfica Unicode, caracteres invisibles, símbolos especiales, marcos estéticos y emojis para el ecosistema **UnifySuite**.
 
 ## ✨ Características Principales
 
